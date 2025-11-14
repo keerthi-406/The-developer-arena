@@ -1,0 +1,46 @@
+class example
+{
+  public static void main(String args[])
+  {
+    System.out.println("hi");
+  }
+
+
+Error:   reached end of file while parsing
+  }
+
+fix: I missed the } at end of the code
+
+
+class example
+{
+  public static void main(String args[])
+  {
+    System.out.println("hi")
+  }
+}
+
+error:  ';' expected
+    System.out.println("hi")
+
+Fix: I missed ; after the printing statement
+
+
+class example
+{
+  public static void Main(String args[])
+  {
+    System.out.println("hi");
+  }
+}
+
+
+Error: Main method not found in class example, please define the main method as:
+   public static void main(String[] args)
+or a JavaFX application class must extend javafx.application.Application
+
+Fix :When i write Main instead of main i got runtime error
+
+
+
+

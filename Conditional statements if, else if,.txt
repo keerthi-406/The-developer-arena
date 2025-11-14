@@ -1,0 +1,8 @@
+Conditional statements: if, else if, else:
+
+Conditional statements are used to make decisions generally conditional statements are if, ifelse, if-elseif-else, Nestedif
+if one condition is true then block of code will be executed if false else part will be executed.
+
+if-else-if : Used to check multiple conditions
+
+Nestedif : if inside the if condition.

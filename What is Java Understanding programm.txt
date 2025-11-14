@@ -1,0 +1,14 @@
+What is Java? Understanding programming concepts?
+
+Java is highlevel programming language and it is partially object-oriented programming language
+
+It is developed by james gosling in 1995, Now it is owned by oracle.
+
+Java is used to build webdevelopment, application development, game development, desktop applications, e.t.c
+
+It is known for WORA(Write once run anywhere)
+
+Concepts in java are class, object, variable, methods, main method, Datatype, Operators, control statements, comments.
+
+
+     

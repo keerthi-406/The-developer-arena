@@ -1,0 +1,16 @@
+Basic methods and code organization:
+
+In Java, a method is a small block of code written to perform a specific task, helping to make a program clean, readable, and easy to manage. Methods allow us to avoid repeating the same code multiple times, because once we write a method, we can call it whenever required. This increases reusability and reduces errors. Code organization means arranging our program neatly by giving meaningful names to methods, grouping related methods together, adding comments, and separating logic into different classes.
+
+Syntax: returntype methodname()
+        {
+        }
+
+Code Organization: 
+
+1. import libraries from package
+2. declare a class
+3. Variables
+5. methods
+6. main method
+
